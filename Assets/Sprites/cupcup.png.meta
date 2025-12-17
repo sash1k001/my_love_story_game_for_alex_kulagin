@@ -1,0 +1,345 @@
+fileFormatVersion: 2
+guid: 321c563ee1b6f8c468bb2128196902c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4109750357524667983
+    second: cupcup_0
+  - first:
+      213: -3327693927451020462
+    second: cupcup_1
+  - first:
+      213: -4927348556785056630
+    second: cupcup_2
+  - first:
+      213: 2556359367321139507
+    second: cupcup_3
+  - first:
+      213: -21772511432527186
+    second: cupcup_4
+  - first:
+      213: -4202371547222665464
+    second: cupcup_5
+  - first:
+      213: -5870954902026755748
+    second: cupcup_6
+  - first:
+      213: -7842168784914372219
+    second: cupcup_7
+  - first:
+      213: 7797875638622971394
+    second: cupcup_8
+  - first:
+      213: -3489675209665733032
+    second: cupcup_9
+  - first:
+      213: 1888814727046971549
+    second: cupcup_10
+  - first:
+      213: -6615173255984569750
+    second: cupcup_11
+  - first:
+      213: 4085056978807293668
+    second: cupcup_12
+  - first:
+      213: 3370080415221178517
+    second: cupcup_13
+  - first:
+      213: -5737319127155407941
+    second: cupcup_14
+  - first:
+      213: -7155029079677538603
+    second: cupcup_15
+  - first:
+      213: -3645051363362393123
+    second: cupcup_16
+  - first:
+      213: -787255272624537100
+    second: cupcup_17
+  - first:
+      213: -2415143894891289073
+    second: cupcup_18
+  - first:
+      213: 571506295374062715
+    second: cupcup_19
+  - first:
+      213: -4923674271629288306
+    second: cupcup_20
+  - first:
+      213: 806141034195602565
+    second: cupcup_21
+  - first:
+      213: 8682465716642054335
+    second: cupcup_22
+  - first:
+      213: 7076879585425276703
+    second: cupcup_23
+  - first:
+      213: -7391215045361296639
+    second: cupcup_24
+  - first:
+      213: 6366535569602929584
+    second: cupcup_25
+  - first:
+      213: 2923879395101281198
+    second: cupcup_26
+  - first:
+      213: -6510970784259859171
+    second: cupcup_27
+  - first:
+      213: 3629765830988136412
+    second: cupcup_28
+  - first:
+      213: 3644873641168230836
+    second: cupcup_29
+  - first:
+      213: -6994257177908599073
+    second: cupcup_30
+  - first:
+      213: 5177197945441220153
+    second: cupcup_31
+  - first:
+      213: 8532912025590036116
+    second: cupcup_32
+  - first:
+      213: 4923516280703363604
+    second: cupcup_33
+  - first:
+      213: -1417694713145797187
+    second: cupcup_34
+  - first:
+      213: -6250494338579185200
+    second: cupcup_35
+  - first:
+      213: -2393454834599856463
+    second: cupcup_36
+  - first:
+      213: -1154871694701027215
+    second: cupcup_37
+  - first:
+      213: 4112913856450941202
+    second: cupcup_38
+  - first:
+      213: -3751131648134687889
+    second: cupcup_39
+  - first:
+      213: -4724983885187284523
+    second: cupcup_40
+  - first:
+      213: -2908056576602748029
+    second: cupcup_41
+  - first:
+      213: 5445755800811648658
+    second: cupcup_42
+  - first:
+      213: -5303323602347724425
+    second: cupcup_43
+  - first:
+      213: -2695975132446386537
+    second: cupcup_44
+  - first:
+      213: 249285313478882419
+    second: cupcup_45
+  - first:
+      213: 4529642339885436565
+    second: cupcup_46
+  - first:
+      213: -8645219609175335876
+    second: cupcup_47
+  - first:
+      213: -8603855194900901704
+    second: cupcup_48
+  - first:
+      213: -4532124982432250158
+    second: cupcup_49
+  - first:
+      213: 5187264707454838230
+    second: cupcup_50
+  - first:
+      213: -1441618350777362895
+    second: cupcup_51
+  - first:
+      213: -1040534037757393459
+    second: cupcup_52
+  - first:
+      213: -8776826677192961459
+    second: cupcup_53
+  - first:
+      213: 4548402031215445054
+    second: cupcup_54
+  - first:
+      213: 2929487902062700231
+    second: cupcup_55
+  - first:
+      213: -393008659639093866
+    second: cupcup_56
+  - first:
+      213: -7572358254796132094
+    second: cupcup_57
+  - first:
+      213: 1767620186176353382
+    second: cupcup_58
+  - first:
+      213: 2655458074092983110
+    second: cupcup_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cupcup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4edacffc24c80930800000000000000
+      internalID: 4109750357524667983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cupcup_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253be0df008a1d1d0800000000000000
+      internalID: -3327693927451020462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5506748905e4df74992f1593bf13df56
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":1.0},"gridSpriteSize":{"x":768.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cupcup_0: 4109750357524667983
+      cupcup_1: -3327693927451020462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

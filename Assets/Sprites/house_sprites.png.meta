@@ -1,0 +1,323 @@
+fileFormatVersion: 2
+guid: 56a45c11d2e93cb4fb3fcd489d257ab8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8105387163578930046
+    second: house_sprites_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: house_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 389
+        width: 86
+        height: 156
+      alignment: 9
+      pivot: {x: 0.47595233, y: 0.09345167}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -11, y: 55}
+        - {x: -24, y: 55}
+        - {x: -24, y: 26}
+        - {x: -28, y: 26}
+        - {x: -28, y: 11}
+        - {x: -29, y: 11}
+        - {x: -29, y: 6}
+        - {x: -33, y: 6}
+        - {x: -33, y: -13}
+        - {x: -28, y: -13}
+        - {x: -28, y: -18}
+        - {x: -24, y: -18}
+        - {x: -24, y: -22}
+        - {x: -19, y: -22}
+        - {x: -19, y: -27}
+        - {x: -10, y: -27}
+        - {x: -10, y: -36}
+        - {x: -19, y: -36}
+        - {x: -19, y: -41}
+        - {x: -24, y: -41}
+        - {x: -24, y: -61}
+        - {x: -19, y: -61}
+        - {x: -19, y: -66}
+        - {x: 16, y: -66}
+        - {x: 16, y: -61}
+        - {x: 21, y: -61}
+        - {x: 21, y: -41}
+        - {x: 16, y: -41}
+        - {x: 16, y: -36}
+        - {x: 5, y: -36}
+        - {x: 5, y: -27}
+        - {x: 16, y: -27}
+        - {x: 16, y: 54}
+        - {x: 5, y: 54}
+        - {x: 5, y: 59}
+        - {x: 4, y: 59}
+        - {x: 4, y: 64}
+        - {x: -1, y: 64}
+        - {x: -1, y: 68}
+        - {x: -11, y: 68}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e73122c5eae1c7070800000000000000
+      internalID: 8105387163578930046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 24
+        width: 154
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5034663, y: 0.0328978}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b724f10a66642428965c0a0a7407be
+      internalID: 543047489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 154
+        width: 25
+        height: 250
+      alignment: 9
+      pivot: {x: 0.53206176, y: 0.041503113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e47103e7e3a8eb746b98aafc5905a99f
+      internalID: -1613848685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 475
+        width: 190
+        height: 148
+      alignment: 9
+      pivot: {x: 0.49788964, y: 0.03943696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4011bb7b98f0d84c95449b12ed340d9
+      internalID: -1168036109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 479
+        width: 163
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5049197, y: 0.03499667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157d69df8c0846f45b75e2530447473c
+      internalID: 1052832596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 473
+        width: 326
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5000002, y: 0.065008104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25afb2f96984dbb4d9429fbcef2b57d4
+      internalID: -200760157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: house_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 440
+        width: 26
+        height: 183
+      alignment: 9
+      pivot: {x: 0.48406866, y: 0.04051117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e67c98aa46526143a84e953658b5cfa
+      internalID: 609487270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e3dcc9b1a5710f047a78c4802ca0e769
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      house_sprites_0: 8105387163578930046
+      house_sprites_1: 543047489
+      house_sprites_2: -1613848685
+      house_sprites_3: -1168036109
+      house_sprites_4: 1052832596
+      house_sprites_5: -200760157
+      house_sprites_6: 609487270
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
